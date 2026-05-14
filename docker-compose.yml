@@ -1,0 +1,8 @@
+services:
+  webtop:
+    image: lscr.io/linuxserver/webtop:latest
+    container_name: linux_gui
+    privileged: true
+    ports:
+      - '6080:3000'
+    restart: unless-stopped
